@@ -8,10 +8,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/Thehunterexe/well1367_pixelart_portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-well1367-pixelart-portfolio-dark.svg"><img src="assets/project-well1367-pixelart-portfolio-light.svg" width="49%" alt="well1367_pixelart_portfolio"></picture></a>&nbsp;<a href="https://github.com/Thehunterexe/well1367_pixelart_portfol1o"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-well1367-pixelart-portfol1o-dark.svg"><img src="assets/project-well1367-pixelart-portfol1o-light.svg" width="49%" alt="well1367_pixelart_portfol1o"></picture></a>
-
-<a href="https://github.com/Thehunterexe/8-bit-music-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-8-bit-music-dark.svg"><img src="assets/project-8-bit-music-light.svg" width="49%" alt="8-bit-music-"></picture></a>&nbsp;<a href="https://github.com/Thehunterexe/GLASSPLAYER"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-glassplayer-dark.svg"><img src="assets/project-glassplayer-light.svg" width="49%" alt="GLASSPLAYER"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
